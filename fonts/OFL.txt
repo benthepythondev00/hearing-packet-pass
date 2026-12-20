@@ -1,0 +1,2 @@
+STIX Two Text and Public Sans are licensed under the SIL Open Font License, Version 1.1.
+Self-hosted Latin variable WOFF2 subsets are bundled locally so the Hearing Packet Pass page loads without third-party font network requests.

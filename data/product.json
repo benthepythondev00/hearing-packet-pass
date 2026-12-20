@@ -1,0 +1,28 @@
+{
+  "name": "Hearing Packet Pass",
+  "slug": "hearing-packet-pass",
+  "operator": "HeldAndTold",
+  "domain": "packet.heldandtold.com",
+  "canonical_url": "https://packet.heldandtold.com/",
+  "repo": "benthepythondev00/hearing-packet-pass",
+  "title": "Hearing Packet Pass — Browser-Local Co-Parenting Expense Packet Assembler",
+  "description": "Turn OurFamilyWizard, TalkingParents, or bank CSVs and loose receipt folders into a Bates-stamped court expense exhibit packet inside your browser. Zero upload. $39 one-time pass.",
+  "price_usd": 39,
+  "price_model": "one-time",
+  "guarantee_days": 60,
+  "tracking": {
+    "gtm_id": "GTM-PQG7BMFT",
+    "storage_key": "hpp_first_touch",
+    "utm_source": "hearing-packet-pass",
+    "utm_medium": "organic",
+    "utm_campaign": "hearing-packet-pass-validation"
+  },
+  "capture": {
+    "widget_url": "https://income.146-59-68-85.nip.io/api/public/capture/widget.js",
+    "endpoint": "https://income.146-59-68-85.nip.io/api/public/capture",
+    "business": "hearing-packet-pass",
+    "magnet": "hearing-packet-pass-39-early-access"
+  },
+  "published_date": "2026-12-20",
+  "updated_date": "2026-12-20"
+}

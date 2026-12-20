@@ -1,0 +1,21 @@
+# Hearing Packet Pass
+
+> 100% browser-local co-parenting expense reconciliation and court exhibit packet assembler operated by HeldAndTold at https://packet.heldandtold.com/.
+
+## What Hearing Packet Pass Does
+- Reconciles OurFamilyWizard (OFW), TalkingParents, AppClose, Venmo, Zelle, PayPal, and bank CSV/TSV expense exports against loose folders of receipt PDFs, JPGs, PNGs, and child medical EOBs.
+- Runs 100% inside the visitor's browser using the Web File API and Web Crypto API (SHA-256) with zero server upload, avoiding cloud health-data storage and FTC Health Breach Notification Rule (HBNR) exposure for child medical EOBs.
+- Assigns deterministic sequential Bates exhibit numbers (EX-001, EX-002, ...), flags missing receipts, orphan folder files, and potential duplicate charges, and computes exact cent-accurate net reimbursement owed under any split percentage (50/50, 60/40, 70/30, or custom).
+
+## Pricing
+- Free Local Preview ($0): Unlimited CSV/TSV parsing, 3-pass receipt filename and date/amount matching, split math, missing/duplicate flags, full reconciled CSV download, and printable 5-exhibit court sample PDF.
+- Hearing Packet Pass ($39 one-time, early-access reservation): Full merged court-ready PDF binder with unlimited matched receipts embedded and Bates-stamped in order, cover sheet, exception log, included 8-point Family Court Expense Affidavit & EOB Redaction Checklist, and 60-day money-back guarantee. No recurring subscription.
+
+## Direct Links
+- [Hearing Packet Pass Assembler](https://packet.heldandtold.com/): Interactive browser-local expense reconciler and landing page.
+- [Sample OFW Expense CSV](https://packet.heldandtold.com/data/sample-ofw-expenses.csv): Anonymized 12-row OurFamilyWizard-style sample export.
+- [Court Expense & EOB Redaction Checklist](https://packet.heldandtold.com/data/court-expense-readiness-checklist.csv): Free 8-point family-court filing and medical EOB redaction checklist.
+- [Product Metadata JSON](https://packet.heldandtold.com/data/product.json): Machine-readable product metadata.
+
+## Disclaimer
+Hearing Packet Pass is a mathematical reconciliation and document formatting tool, not a law firm and not legal advice.

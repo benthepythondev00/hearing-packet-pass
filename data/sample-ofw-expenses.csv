@@ -1,0 +1,13 @@
+Date,Category,Description,Paid By,Amount,Parent A Share %,Receipt Filename,Status
+2026-06-14,Medical EOB,Pediatric urgent care copay and strep panel (EOB #4419),Parent A,185.00,50,2026-06-14_pediatric-eob-4419.pdf,Unpaid
+2026-06-22,Childcare,Summer day camp week 2 deposit - Oakridge Rec,Parent A,340.00,50,oakridge-camp-wk2-receipt.pdf,Unpaid
+2026-07-03,Dental,Orthodontic bracket adjustment monthly payment,Parent B,210.00,50,2026-07-03_ortho-invoice.jpg,Approved
+2026-07-18,Medical EOB,Pediatric asthma inhaler refill - CVS #0821,Parent A,64.50,50,cvs-rx-inhaler-0718.png,Unpaid
+2026-08-05,Extracurricular,Fall youth soccer registration and jersey kit,Parent A,195.00,50,fall-soccer-2026-reg.pdf,Unpaid
+2026-08-06,Extracurricular,Fall youth soccer registration and jersey kit,Parent A,195.00,50,,Unpaid
+2026-08-19,School,Third grade supply pack and Chromebook protection plan,Parent B,128.00,50,2026-08-19_school-supplies.pdf,Approved
+2026-09-04,Medical EOB,Pediatric ophthalmology exam and lens prescription,Parent A,275.00,50,missing_eye_exam_eob.pdf,Disputed
+2026-09-17,Childcare,September after-school care tuition - Maple Elementary,Parent A,420.00,50,maple-aftercare-sept-2026.pdf,Unpaid
+2026-10-02,Dental,Six-month cleaning and fluoride treatment (EOB #7812),Parent A,142.00,50,2026-10-02_dental-eob-7812.pdf,Unpaid
+2026-10-15,Medical EOB,Physical therapy evaluation for ankle sprain,Parent B,160.00,50,pt-eval-1015-receipt.pdf,Approved
+2026-11-01,Childcare,November after-school care tuition - Maple Elementary,Parent A,420.00,50,maple-aftercare-nov-2026.pdf,Unpaid
